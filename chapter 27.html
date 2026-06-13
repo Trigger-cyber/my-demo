@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="" alt="" width="">
+   <i> <h1>Chapter 27
+    </h1></i>
+<div id="story">
+
+
+
+Truth Comes Out
+<br><br>
+The next day, Bismarke confronted Kimly.
+"Was it you?"
+Kimly remained silent.
+That silence was enough.
+<br><br>
+Bismarke finally understood.
+The messages.
+The photo.
+<br><br>
+The rumors.
+Everything had been part of the plan.
+He felt disappointed.
+<br><br>
+Not angry.
+Just disappointed.
+
+
+</div>
+<button onclick="readMale()">🔊 Male Voice</button>
+
+<button onclick="readFemale()">🔊 Female Voice</button>
+<button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+
+
+
+
+
+
+
+<script>
+function autoSpeak() {
+    let text = document.getElementById("story").innerText;
+
+    let speech = new SpeechSynthesisUtterance(text);
+
+    let voices = speechSynthesis.getVoices();
+
+    // pick any good default voice
+    speech.voice = voices[0] || null;
+
+    speech.rate = 1;
+    speech.pitch = 1;
+
+    speechSynthesis.cancel();
+    speechSynthesis.speak(speech);
+}
+
+/* Try autoplay when page loads */
+window.onload = function () {
+    autoSpeak();
+};
+
+/* Backup: phones require user interaction */
+document.addEventListener("click", function startOnce() {
+    autoSpeak();
+    document.removeEventListener("click", startOnce);
+});
+</script>
+<button>
+    <a href="chapter 28.html"><i>Chapter 28</i></a>
+</button>
+<style>
+    h1{
+        text-align: center;
+        font-size: 60px;
+    }
+    button{
+        margin: 50px;
+        bottom: 0;
+    }
+    
+        
+body {
+  background-image: url("7.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+</style>
+    
+</style>
+</body>
+</html>

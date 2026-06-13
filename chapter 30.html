@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="" alt="" width="">
+   <i> <h1>Chapter 30
+    </h1></i>
+<div id="story">
+
+The New Beginning
+<br><br>
+Weeks passed peacefully.
+Kimly focused on her studies.
+Void Shadow focused on gaming.
+<br><br>
+Jacob focused on football.
+Duncan focused on DLS tournaments.
+And Bismarke spent more time with Isabella.
+One evening they sat together watching the sunset.
+<br><br>
+"It feels like everything is finally calm," Isabella said.
+Bismarke smiled.
+"I hope so."
+But just then, Isabella's phone vibrated.
+<br><br>
+She looked at the screen.
+Her smile disappeared.
+Bismarke noticed immediately.
+"What happened?"
+<br><br>
+Isabella slowly showed him the message.
+The message said:
+"I found out the truth about your past. We need to talk."
+Neither of them recognized the sender.
+<br><br>
+And just like that, a new mystery began.
+End of Chapter 30 🔥
+<br><br>
+Next: Chapters 31–40: Isabella's Secret Past, a mysterious stranger arrives, friendships are tested,
+the biggest twist of the story is revealed and The Legend Called Lil Shadow 
+
+
+
+
+</div>
+<button onclick="readMale()">🔊 Male Voice</button>
+
+<button onclick="readFemale()">🔊 Female Voice</button>
+<button onclick="speechSynthesis.cancel()">⏹ Stop</button>
+
+
+
+
+
+
+
+<script>
+function autoSpeak() {
+    let text = document.getElementById("story").innerText;
+
+    let speech = new SpeechSynthesisUtterance(text);
+
+    let voices = speechSynthesis.getVoices();
+
+    // pick any good default voice
+    speech.voice = voices[0] || null;
+
+    speech.rate = 1;
+    speech.pitch = 1;
+
+    speechSynthesis.cancel();
+    speechSynthesis.speak(speech);
+}
+
+/* Try autoplay when page loads */
+window.onload = function () {
+    autoSpeak();
+};
+
+/* Backup: phones require user interaction */
+document.addEventListener("click", function startOnce() {
+    autoSpeak();
+    document.removeEventListener("click", startOnce);
+});
+</script>
+<button>
+    <a href="index.html"><i>Homepage</i></a>
+</button>
+<style>
+    h1{
+        text-align: center;
+        font-size: 60px;
+    }
+    button{
+        margin: 50px;
+        bottom: 0;
+    }
+    
+        
+body {
+  background-image: url("10.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+</style>
+    
+</style>
+</body>
+</html>
